@@ -1,0 +1,16 @@
+[package]
+name = "spout_harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+spout = { path = "../spout" }
+wgpu = "29"
+pollster = "0.3"
+bytemuck = "1.15"
+half = "2"
+log = "0.4"
+env_logger = "0.11"
+
+[profile.release]
+opt-level = 3

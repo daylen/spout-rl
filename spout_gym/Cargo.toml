@@ -1,0 +1,23 @@
+[package]
+name = "spout_gym"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "spout_gym"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+pyo3 = "0.22"
+numpy = "0.22"
+rayon = "1.10"
+fastrand = "2"
+
+[features]
+default = []
+extension-module = ["pyo3/extension-module"]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1

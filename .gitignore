@@ -1,0 +1,21 @@
+# Rust build output
+target/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.egg-info/
+
+# Large RL artifacts (checkpoints + rendered videos) — excluded from the repo.
+# Training curves (log.csv, config.json) ARE kept.
+*.pt
+*.ckpt
+*.mp4
+*.gif
+*.webm
+
+# OS / editor
+.DS_Store
+*.swp

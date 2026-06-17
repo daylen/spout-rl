@@ -1,0 +1,11 @@
+/target
+.DS_Store
+**/*.rs.bk
+# Generated test output PNGs (not committed; only tests/golden/ is committed).
+/tests/output/*.png
+node_modules/
+.claude/worktrees/
+# Xcode build output
+ios/build/
+ios/**/*.xcuserstate
+ios/**/xcuserdata/
